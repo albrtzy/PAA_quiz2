@@ -13,7 +13,6 @@ export const graph: GraphType = {
   "Kenjeran": { "Pakuwon City": 3, "Suramadu": 5 },
   "Tunjungan Plaza": { "Unair": 4, "Gubeng": 3, "Tanjung Perak": 6 },
   "Suramadu": { "Kenjeran": 5, "Tanjung Perak": 8 },
-  // Lokasi Baru:
   "Rungkut": { "ITS": 5 },
   "Gubeng": { "Unair": 2, "Tunjungan Plaza": 3 },
   "Tanjung Perak": { "Tunjungan Plaza": 6, "Suramadu": 8 }
